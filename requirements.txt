@@ -29,7 +29,7 @@ MarkupSafe==2.1.5
 mdurl==0.1.2
 multidict==6.0.5
 nodeenv==1.9.1
-orjson==3.10.5
+orjson==3.13.0
 pkce==1.0.3
 platformdirs==4.2.2
 pre-commit==3.8.0
